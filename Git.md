@@ -6,6 +6,7 @@ git checkout -b feature/game-service
 ```
 ### После окончания работы над веткой фичи:
 ```bash
-git branch -d feature/leaderboard-service
+git switch develop
+git branch -d feature/game-service
 git fetch --prune
 ```
