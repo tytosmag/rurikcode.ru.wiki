@@ -1,0 +1,32 @@
+## Порты:
+### DB
+```
+POSTGRES_PORT=5432
+```
+### Services
+```
+AUTH_PORT=3000
+```
+```
+CLIENT_PORT=5173
+```
+```
+LEADERBOARD_PORT=3001
+```
+```
+GAME_PORT=3002
+```
+
+### Observability
+```
+NODE_EXPORTER_PORT=9100
+```
+```
+CADVISOR_PORT=18080
+```
+```
+POSTGRES_EXPORTER_PORT=9187
+```
+```
+NGINX_EXPORTER_PORT=9113
+```
