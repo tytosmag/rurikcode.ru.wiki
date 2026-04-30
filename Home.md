@@ -7,3 +7,4 @@ Page:
 - [Ports](/tytosmag/rurikcode.ru/wiki/Ports)
 - [Observability](/tytosmag/rurikcode.ru/wiki/Observability)
 - [Security](/tytosmag/rurikcode.ru/wiki/Security)
+- [Containers](/tytosmag/rurikcode.ru/wiki/Containers)
