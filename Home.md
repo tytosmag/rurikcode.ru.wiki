@@ -8,3 +8,4 @@ Page:
 - [Observability](/tytosmag/rurikcode.ru/wiki/Observability)
 - [Security](/tytosmag/rurikcode.ru/wiki/Security)
 - [Containers](/tytosmag/rurikcode.ru/wiki/Containers)
+- [CI/CD](/tytosmag/rurikcode.ru/wiki/CI-CD)
