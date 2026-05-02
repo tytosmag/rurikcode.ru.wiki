@@ -1,19 +1,19 @@
-## Docker Compose
-### Останавливаем docker-compose:
+## Docker Compose V1
+### Останавливаем docker compose:
 ```bash
-sudo docker-compose down
+sudo docker compose down
 ```
 ### Полный сброс данных (ключ -v удаляет данные Postgres)
 ```bash
-sudo docker-compose down -v
+sudo docker compose down -v
 ```
-### Обычный запуск docker-compose:
+### Обычный запуск docker compose:
 ```bash
-sudo docker-compose up
+sudo docker compose up
 ```
 ### Запуск в фоновом режиме (-d), предварительно пересобрав образы (--build):
 ```bash
-sudo docker-compose up --build -d
+sudo docker compose up --build -d
 ```
 ### Рестарт сервисов:
 ```bash
@@ -45,4 +45,20 @@ test is successful
 ### У Aloy нет портов наружу, если требуется проверить Alloy:
 ```
 sudo docker logs rurik_alloy_agent --tail=100
+```
+
+## Docker Compose V2
+local:
+```
+docker compose up -d
+```
+
+staging:
+```
+docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
+```
+
+production:
+```
+docker compose -f docker-compose.yml -f docker-compose.production.yml up -d
 ```
