@@ -1,4 +1,18 @@
-## Docker Compose V1
+## Docker Compose UP
+dev/local:
+```
+docker compose up -d --build
+```
+staging-like:
+```
+docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
+```
+production-like:
+```
+docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+```
+
+## Docker Compose DOWN
 ### Останавливаем docker compose:
 ```bash
 sudo docker compose down
@@ -7,14 +21,7 @@ sudo docker compose down
 ```bash
 sudo docker compose down -v
 ```
-### Обычный запуск docker compose:
-```bash
-sudo docker compose up
-```
-### Запуск в фоновом режиме (-d), предварительно пересобрав образы (--build):
-```bash
-sudo docker compose up --build -d
-```
+
 ### Рестарт сервисов:
 ```bash
 sudo docker compose restart gateway
@@ -45,20 +52,4 @@ test is successful
 ### У Aloy нет портов наружу, если требуется проверить Alloy:
 ```
 sudo docker logs rurik_alloy_agent --tail=100
-```
-
-## Docker Compose V2
-local:
-```
-docker compose up -d
-```
-
-staging:
-```
-docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
-```
-
-production:
-```
-docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
 ```
