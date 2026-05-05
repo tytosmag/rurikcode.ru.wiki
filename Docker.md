@@ -60,5 +60,5 @@ docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
 
 production:
 ```
-docker compose -f docker-compose.yml -f docker-compose.production.yml up -d
+docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
 ```
