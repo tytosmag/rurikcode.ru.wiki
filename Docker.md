@@ -11,6 +11,10 @@ production-like:
 ```
 docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
 ```
+production-like (вспомогательный режим для проверки локального кода до публикации image):
+```
+docker compose -f docker-compose.yml -f docker-compose.prod.local.yml up -d
+```
 
 ## Docker Compose DOWN
 ### Останавливаем docker compose:
