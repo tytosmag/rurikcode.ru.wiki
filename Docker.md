@@ -1,29 +1,36 @@
 ## Docker Compose UP
-dev/local:
+
+| Режим | Команда | Назначение |
+|---|---|---|
+| **dev/local** | `docker compose up -d --build` | Локальная разработка, hot reload frontend через Vite |
+| **staging-like** | `docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d` | Проверка максимально близко к staging, с staging image/tag/config |
+| **production-like** | `docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d` | Проверка максимально близко к production, с production image/tag/config |
+| **production-like local build** | `docker compose -f docker-compose.yml -f docker-compose.prod.local.yml up -d --build` | Проверка локального кода в production-стиле до публикации image |
+
+
+## Docker Compose UP/DOWN
+### dev/local
 ```
 docker compose up -d --build
-```
-staging-like:
-```
-docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
-```
-production-like:
-```
-docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
-```
-production-like (вспомогательный режим для проверки локального кода до публикации image):
-```
-docker compose -f docker-compose.yml -f docker-compose.prod.local.yml up -d
+docker compose down
 ```
 
-## Docker Compose DOWN
-### Останавливаем docker compose:
-```bash
-sudo docker compose down
+### staging-like
 ```
-### Полный сброс данных (ключ -v удаляет данные Postgres)
-```bash
-sudo docker compose down -v
+docker compose -f docker-compose.yml -f docker-compose.staging.yml up -d
+docker compose -f docker-compose.yml -f docker-compose.staging.yml down
+```
+
+### production-like
+```
+docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+docker compose -f docker-compose.yml -f docker-compose.prod.yml down
+```
+
+### production-like local build
+```
+docker compose -f docker-compose.yml -f docker-compose.prod.local.yml up -d --build
+docker compose -f docker-compose.yml -f docker-compose.prod.local.yml down
 ```
 
 ### Рестарт сервисов:
